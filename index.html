@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="RulerEdit: Quantitative Image Editing via 3D Rulers">
+  <title>RulerEdit: Quantitative Image Editing via 3D Rulers</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="static/favicon-32.png">
+  <link rel="icon" type="image/svg+xml" sizes="any" href="static/logo.svg">
+  <link rel="apple-touch-icon" sizes="180x180" href="static/apple-touch-icon.png">
+  <link rel="stylesheet" href="static/style.css?release=20261129b">
+  <script defer src="static/data.js?release=20261129b"></script>
+  <script defer src="static/page.js?release=20261129b"></script>
+  <script defer src="static/trace-data.js?release=20261129b"></script>
+  <script defer src="static/trace-cards.js?release=20261129b"></script>
+  <script defer src="static/trace.js?v=8"></script>
+  <link rel="stylesheet" href="static/qualitative.css?v=12">
+  <script defer src="static/qualitative/data.js?v=12"></script>
+  <script defer src="static/qualitative.js?v=13"></script>
+</head>
+<body id="top">
+  <header class="top">
+    <nav class="wrap top-nav" aria-label="Page sections">
+      <button class="skip" type="button" data-scroll="main">Skip to content</button>
+      <button class="wordmark nav-button" type="button" data-scroll="top"><img src="static/logo.svg" width="34" height="34" alt=""> RulerEdit</button>
+      <div><button class="nav-button" type="button" data-scroll="abstract">Abstract</button><button class="nav-button" type="button" data-scroll="overview">Overview</button><button class="nav-button" type="button" data-scroll="method">Method</button><button class="nav-button" type="button" data-scroll="agent">Agent</button><button class="nav-button" type="button" data-scroll="training">Training data</button><button class="nav-button" type="button" data-scroll="results">Comparisons</button><button class="nav-button" type="button" data-scroll="quantitative">Results</button><button class="nav-button" type="button" data-scroll="theory">Geometry</button><button class="nav-button" type="button" data-scroll="bibtex">BibTeX</button></div>
+    </nav>
+  </header>
+  <main id="main">
+    <div class="wrap">
+      <header class="intro">
+        <p class="eyebrow">Quantitative image editing</p>
+        <h1><span>RulerEdit:</span> Quantitative Image Editing via 3D Rulers</h1>
+        <p class="authors"><span class="author-name">Jinglin Chen</span> <span aria-hidden="true">&middot;</span> <span class="author-name">Shiyi Zhang</span> <span aria-hidden="true">&middot;</span> <span class="author-name">Zetong Zhao</span> <span aria-hidden="true">&middot;</span> <span class="author-name">Shilin Ma</span> <span aria-hidden="true">&middot;</span> <span class="author-name">Yansong Tang<sup>&dagger;</sup></span></p>
+        <p class="affiliation">Tsinghua Shenzhen International Graduate School, Tsinghua University</p>
+        <p class="affiliation"><sup>&dagger;</sup> Corresponding author</p>
+        <nav class="resources" aria-label="Project resources">
+          <a class="resource primary" href="https://arxiv.org/abs/ARXIV_ID">arXiv</a>
+          <a class="resource" href="https://github.com/CJL196/RulerEdit">Code</a>
+          <a class="resource" href="https://huggingface.co/cjl196/RulerEdit">Model</a>
+        </nav>
+        <p class="tldr"><strong>TL;DR</strong> RulerEdit measures an editing request as a ruler in 3D, then renders it into visual cues that an image editing model follows.</p>
+      </header>
+    </div>
+
+    <section class="band" id="abstract">
+      <div class="reading">
+        <p class="eyebrow">Abstract</p>
+        <h2>Abstract</h2>
+        <p id="abstract-text">Current image editing models follow the semantics of instructions but cannot change an object by a user-specified 3D length. We attribute this to a lack of spatial intelligence: 2D editing models learn only on the image plane and cannot measure or follow lengths in 3D. We propose RulerEdit for quantitative image editing. RulerEdit first converts the editing request into a target ruler in 3D space and then renders it into depth-aware visual cues, namely a shifted scene that describes the motion and a swept surface that describes the final shape, which guide the editing model. Since a single image carries no absolute scale, the ruler length is defined relative to a reference ruler in the same image, and a user or an agent constructs the ruler by picking five points on visible surfaces, which are lifted to 3D with monocular depth. Trained only on procedurally generated Blender data, RulerEdit directly edits real photographs. We also introduce RulerBench to evaluate quantitative editing. Compared with other editing models, RulerEdit edits sizes more accurately and achieves clearly lower errors on multiple metrics.</p>
+      </div>
+    </section>
+
+    <section class="band tinted" id="overview">
+      <div class="wrap">
+        <p class="eyebrow">01 / Overview</p>
+        <h2>Measure first, then edit</h2>
+        <p class="section-copy">Image editing models follow instructions such as "move" or "pull out," but once the instruction contains a number, the magnitude of the edit is nearly random. Such a length is a quantity in 3D, whereas editing models learn only on the 2D image plane and lack spatial intelligence. We propose RulerEdit with a <strong>measure-then-edit</strong> paradigm: it first measures the request as a ruler in 3D and then lets the model follow it.</p>
+        <figure class="paper-figure teaser">
+          <a data-zoom href="static/hd/figures/teaser.webp"><picture><source media="(min-width: 900px)" srcset="static/hd/figures/teaser.webp"><img src="static/hd/figures/teaser-sm.webp" srcset="static/hd/figures/teaser-sm.webp 1280w, static/hd/figures/teaser.webp 3200w" sizes="(min-width: 1100px) 1024px, calc(100vw - 28px)" width="3200" height="1450" alt="Real images before and after ruler-guided editing, an agent constructing a ruler, and examples of Blender training data."></picture></a>
+          <figcaption>Real photographs edited by RulerEdit, with the target ruler drawn on each pair (teal: displacement, yellow: span). Right: a ruler built by the agent. Bottom: the Blender training data.</figcaption>
+        </figure>
+        <div class="contributions">
+          <h3>Contributions</h3>
+          <ul>
+            <li>We define quantitative image editing and build RulerBench to evaluate the 3D error of edits.</li>
+            <li>We propose RulerEdit, which constructs the editing request as a 3D target ruler and renders it into visual cues, bringing spatial intelligence to 2D image editing models.</li>
+            <li>We show that this spatial intelligence can be learned solely from Blender renderings and generalizes to real photographs.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="method">
+      <div class="wrap">
+        <p class="eyebrow">02 / Method</p>
+        <h2>Five points, one ruler, two visual cues</h2>
+        <p class="section-copy">A single image has no absolute scale, so the ruler length is a ratio to a reference ruler in the scene. A user or an agent picks five points on visible surfaces, and monocular depth lifts them to 3D.</p>
+        <div class="overview-details">
+          <div><h3>The five-point control</h3><p><i>R</i><sub>0</sub><i>R</i><sub>1</sub> is the reference ruler, <i>A</i> and <i>B</i> give the direction, and <i>P</i> is the anchor. The ratio <i>r</i> sets the ruler length, and the anchor fraction <i>&alpha;</i> places <i>P</i> along it. No point has to float in mid-air.</p></div>
+          <div><h3>Two depth-aware visual cues</h3><p>The <strong>shifted scene</strong> moves the whole scene along the ruler and reprojects it, showing where the part should go. The <strong>swept surface</strong> sweeps the ruler across the scene, showing the extent the part should occupy.</p></div>
+        </div>
+        <figure class="paper-figure single">
+          <a data-figure="single_ruler_all_edits" data-zoom href="static/hd/figures/single_ruler_all_edits.webp"><img src="static/hd/figures/single_ruler_all_edits-sm.webp" width="1024" height="683" loading="lazy" alt="Five-point control and rendered cues for whole-object translation, whole-object resizing, and a drawer."></a>
+          <figcaption>Translation uses the shifted scene, resizing uses the swept surface, and a drawer uses both.</figcaption>
+        </figure>
+                <figure class="paper-figure">
+          <a data-figure="main_fig" data-zoom href="static/hd/figures/main_fig.webp"><img src="static/hd/figures/main_fig-sm.webp" width="1024" height="499" loading="lazy" alt="RulerEdit pipeline: the agent constructs a ruler, the renderer produces two visual cues, and the editing model generates the result; training uses Blender pairs."></a>
+          <figcaption>The agent constructs the ruler, the renderer turns it into visual cues, and Qwen-Image-Edit-2511 with a LoRA trained on Blender pairs generates the edit.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="band tinted" id="agent">
+      <div class="wrap">
+        <p class="eyebrow">03 / Ruler construction</p>
+        <h2>An agent that constructs the ruler</h2>
+        <p class="section-copy">Many requests must be measured and calculated before a ruler can be placed. The agent picks points, measures in the predicted geometry, runs Python, and previews the ruler before submitting it; the user can then drag any point to refine it. Step through four example runs below.</p>
+        <div id="agent-cases" class="case-carousel" role="region" aria-roledescription="carousel" aria-label="Example runs of the ruler-construction agent">
+          <div class="case-toolbar">
+            <p class="case-figure-label">Example runs</p>
+            <div class="case-controls">
+              <button class="icon-button" type="button" id="s1-prev" title="Previous case" aria-label="Previous case"></button>
+              <span id="s1-count"></span>
+              <button class="icon-button" type="button" id="s1-next" title="Next case" aria-label="Next case"></button>
+              <a class="icon-button" id="s1-zoom" data-zoom title="Enlarge case" aria-label="Enlarge case"></a>
+            </div>
+          </div>
+          <div id="s1-slides" class="case-slides"></div>
+          <h3 id="s1-title" aria-live="polite"></h3>
+        </div>
+        <div class="viewer" id="agent-replay" role="region" aria-labelledby="s1-title">
+          <blockquote id="agent-request" class="agent-request"></blockquote>
+          <div class="replay-controls">
+            <button class="icon-button" type="button" id="agent-prev" title="Previous step" aria-label="Previous step">&larr;</button>
+            <button class="icon-button" type="button" id="agent-play" title="Play trace" aria-label="Play trace">&#9654;</button>
+            <button class="icon-button" type="button" id="agent-next" title="Next step" aria-label="Next step">&rarr;</button>
+            <span id="agent-progress" aria-live="polite"></span>
+          </div>
+          <ol id="agent-steps" aria-label="Tool calls"></ol>
+          <aside class="trace-agent" id="agent-commentary">
+            <strong id="agent-commentary-label" title="Agent commentary is translated from the original log where applicable."></strong>
+            <p></p>
+          </aside>
+          <div class="agent-layout">
+            <div class="replay-stage">
+              <div class="replay-scene">
+                <div class="replay-canvas">
+                  <div class="marked-scene" id="agent-source"></div>
+                  <div id="agent-inset" hidden></div>
+                </div>
+                <div class="replay-caption">Source &middot; <span id="agent-overlay-caption"></span></div>
+              </div>
+              <div class="replay-media" id="agent-media" hidden></div>
+            </div>
+            <article class="replay-detail">
+              <header class="trace-tool-header">
+                <h3 id="agent-tool"></h3>
+                <button class="trace-raw" id="agent-raw" type="button" aria-pressed="false" aria-controls="agent-arguments agent-return" title="Show trace fields">Fields</button>
+              </header>
+              <div class="trace-pane">
+                <h4 id="agent-input-label">Input parameters</h4>
+                <div class="trace-scroll trace-input" id="agent-arguments" role="region" aria-labelledby="agent-input-label" tabindex="0"><div class="trace-content"></div></div>
+              </div>
+              <div class="trace-pane">
+                <h4 id="agent-output-label">Output result</h4>
+                <div class="trace-scroll trace-output" id="agent-return" role="region" aria-labelledby="agent-output-label" tabindex="0"><div class="trace-content"></div></div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="band" id="training">
+      <div class="wrap">
+        <p class="eyebrow">04 / Training data</p>
+        <h2>Learning from Blender only</h2>
+        <p class="section-copy">We render 10,156 before-and-after pairs in Blender with random rooms, furniture, materials, lighting and cameras. They cover whole-object translation and resizing and more than twenty mechanisms, such as drawers, telescoping tubes and liquid levels. Trained without any real image, the model directly edits real photographs.</p>
+        <p class="section-copy">One pair per edit type, source on the left and target on the right.</p>
+        <div id="training-grid" class="training-grid"></div>
+      </div>
+    </section>
+
+    <section class="band tinted" id="results">
+      <div class="wrap">
+        <p class="eyebrow">05 / Comparisons</p>
+        <h2>Comparison with other editing methods</h2>
+        <p class="section-copy">RulerBench has a synthetic split of 1,305 Blender edits and a capture split of 105 photographs with tape-measured lengths. Each method receives the target ruler in its own control format.</p>
+        <div id="qualitative-comparison"></div>
+      </div>
+    </section>
+
+    <section class="band" id="quantitative">
+      <div class="wrap">
+        <p class="eyebrow">06 / Results</p>
+        <h2>Quantitative results</h2>
+        <p class="section-copy">On 50 synthetic pairs, RulerEdit succeeds on every edit and has the lowest full-image error.</p>
+        <div class="table-wrap" tabindex="0" role="region" aria-labelledby="table1-caption">
+          <table id="table1">
+            <caption id="table1-caption">50 synthetic pairs. Errors (mean / median / P90, px) count successful outputs only. <sup>&dagger;</sup>: from the ground truth; --: no success or unsupported.</caption>
+            <thead>
+              <tr><th rowspan="2" scope="col">Method</th><th rowspan="2" scope="col">Input</th><th colspan="2" scope="colgroup">Translation</th><th colspan="2" scope="colgroup">Resizing</th><th scope="col">Full image</th></tr>
+              <tr><th scope="col">Success &uarr;</th><th scope="col">Error (px) &darr;</th><th scope="col">Success &uarr;</th><th scope="col">Error (px) &darr;</th><th scope="col">MSE &darr; / SSIM &uarr;</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Qwen-Image-Edit-2511</th><td>2D line</td><td>0/31 (0%)</td><td>--</td><td>0/19 (0%)</td><td>--</td><td>6.97 / 0.881</td></tr>
+              <tr><th scope="row">Qwen-Image-Edit-2511</th><td>Our 3D cues</td><td>1/31 (3.2%)</td><td>15.15 / 15.15 / 15.15</td><td>0/19 (0%)</td><td>--</td><td>15.54 / 0.830</td></tr>
+              <tr><th scope="row">Qwen-Image-Edit-2511</th><td>Endpoint text</td><td>0/31 (0%)</td><td>--</td><td>1/19 (5.3%)</td><td>37.77 / 37.77 / 37.77</td><td>8.76 / 0.839</td></tr>
+              <tr><th scope="row">GPT-Image-2</th><td>2D line</td><td>6/31 (19.4%)</td><td>17.76 / 15.19 / 25.21</td><td>13/19 (68.4%)</td><td>16.16 / 15.70 / 26.27</td><td>4.15 / 0.909</td></tr>
+              <tr><th scope="row">GPT-Image-2</th><td>Our 3D cues</td><td>3/31 (9.7%)</td><td>16.21 / 14.43 / 21.20</td><td>4/19 (21.1%)</td><td>17.32 / 16.79 / 31.05</td><td>5.91 / 0.897</td></tr>
+              <tr><th scope="row">GPT-Image-2</th><td>Endpoint text</td><td>16/31 (51.6%)</td><td>20.31 / 19.21 / 29.75</td><td>10/19 (52.6%)</td><td>18.71 / 14.62 / 40.50</td><td>3.55 / 0.906</td></tr>
+              <tr><th scope="row">GSI-BAGEL</th><td>Numeric text<sup>&dagger;</sup></td><td>2/31 (6.5%)</td><td>64.40 / 64.40 / 68.47</td><td>1/19 (5.3%)</td><td>5.68 / 5.68 / 5.68</td><td>10.52 / 0.894</td></tr>
+              <tr><th scope="row">PhyEdit</th><td>Mask + displ.</td><td>11/31 (35.5%)</td><td>7.64 / 7.85 / 10.68</td><td>--</td><td>--</td><td>2.97 / 0.940</td></tr>
+              <tr><th scope="row">PhyEdit</th><td>GT mask<sup>&dagger;</sup> + displ.</td><td>14/31 (45.2%)</td><td>7.73 / 7.05 / 11.77</td><td>--</td><td>--</td><td>2.71 / 0.942</td></tr>
+              <tr><th scope="row">Thinking in Boxes</th><td>3D box</td><td>21/31 (67.7%)</td><td>6.45 / 6.10 / 12.90</td><td>1/19 (5.3%)</td><td>12.80 / 12.80 / 12.80</td><td>6.20 / 0.885</td></tr>
+              <tr><th scope="row">BoxCtrl</th><td>3D box</td><td>25/31 (80.6%)</td><td><strong>5.65</strong> / 3.14 / 14.51</td><td>14/19 (73.7%)</td><td>5.17 / 3.19 / 12.06</td><td>7.06 / 0.931</td></tr>
+              <tr><th scope="row">RoPEMover</th><td>Mask + displ.</td><td>29/31 (93.5%)</td><td>7.13 / 6.94 / 11.92</td><td>--</td><td>--</td><td>2.74 / 0.916</td></tr>
+              <tr class="ours"><th scope="row">RulerEdit</th><td>Our 3D cues</td><td><strong>31/31 (100%)</strong></td><td>5.71 / <strong>3.09</strong> / <strong>7.90</strong></td><td><strong>19/19 (100%)</strong></td><td><strong>4.65</strong> / <strong>2.71</strong> / <strong>10.98</strong></td><td><strong>0.64</strong> / <strong>0.963</strong></td></tr>
+            </tbody>
+          </table>
+        </div>
+        
+        <p class="section-copy">On captured photographs, RulerEdit has the lowest length and endpoint errors; GPT-Image-2 succeeds slightly more often but ignores the specified size.</p>
+<div class="table-wrap" tabindex="0" role="region" aria-labelledby="table2-caption">
+          <table id="table2">
+            <caption id="table2-caption">Capture split, all methods given the ground-truth ruler (median / P90). RoPEMover and PhyEdit support 91 of the 105 pairs.</caption>
+            <thead>
+              <tr><th rowspan="2" scope="col">Method</th><th rowspan="2" scope="col">Succ. &uarr;</th><th colspan="2" scope="colgroup"><i>e</i><sub>&ell;</sub> (%) &darr;</th><th colspan="2" scope="colgroup"><i>e</i><sub>&theta;</sub> (&deg;) &darr;</th><th colspan="2" scope="colgroup"><i>e</i><sub>EPE</sub> (px) &darr;</th></tr>
+              <tr><th scope="col">Med.</th><th scope="col">P90</th><th scope="col">Med.</th><th scope="col">P90</th><th scope="col">Med.</th><th scope="col">P90</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">BoxCtrl</th><td>31/105</td><td>3.83</td><td>60.19</td><td>1.70</td><td>35.34</td><td>4.97</td><td>26.97</td></tr>
+              <tr><th scope="row">RoPEMover</th><td>55/91</td><td>5.93</td><td>24.53</td><td>5.15</td><td>34.23</td><td>11.92</td><td>43.73</td></tr>
+              <tr><th scope="row">PhyEdit</th><td>47/91</td><td>6.13</td><td>36.73</td><td>2.81</td><td>10.65</td><td>10.74</td><td>31.89</td></tr>
+              <tr><th scope="row">GPT-Image-2</th><td>98/105</td><td>15.51</td><td>47.94</td><td>7.57</td><td>17.26</td><td>31.00</td><td>69.27</td></tr>
+              <tr class="ours"><th scope="row">RulerEdit</th><td>93/105</td><td><strong>2.41</strong></td><td><strong>23.07</strong></td><td>2.45</td><td>10.89</td><td><strong>4.05</strong></td><td><strong>16.96</strong></td></tr>
+            </tbody>
+          </table>
+        </div>
+        
+        <p class="section-copy">With rulers built by the agent, editing stays accurate end to end, even without the reference ruler.</p>
+<div class="table-wrap" tabindex="0" role="region" aria-labelledby="table3-caption">
+          <table id="table3">
+            <caption id="table3-caption">Capture split (mean / median / P90). <strong>w/</strong> and <strong>w/o</strong>: the agent is or is not given the reference ruler and the ratio.</caption>
+            <thead>
+              <tr><th rowspan="2" scope="col">Metric</th><th colspan="2" scope="colgroup">Construction</th><th colspan="3" scope="colgroup">Editing</th></tr>
+              <tr><th scope="col">w/</th><th scope="col">w/o</th><th scope="col">GT ruler</th><th scope="col">Agent w/</th><th scope="col">Agent w/o</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Success &uarr;</th><td>--</td><td>--</td><td>93/105</td><td>93/105</td><td>87/105</td></tr>
+              <tr><th scope="row"><i>e</i><sub>&ell;</sub> (%) &darr;</th><td>4.61 / 3.14 / 9.83</td><td>4.53 / 2.53 / 9.27</td><td>7.37 / 2.41 / 23.07</td><td>8.48 / 5.11 / 19.87</td><td>8.08 / 4.35 / 19.19</td></tr>
+              <tr><th scope="row"><i>e</i><sub>&theta;</sub> (&deg;) &darr;</th><td>3.25 / 1.95 / 8.46</td><td>3.51 / 2.18 / 8.20</td><td>4.71 / 2.45 / 10.89</td><td>4.65 / 2.51 / 10.77</td><td>5.75 / 3.45 / 12.66</td></tr>
+              <tr><th scope="row"><i>e</i><sub>proj</sub> (px) &darr;</th><td>4.42 / 3.14 / 10.39</td><td>4.81 / 3.32 / 9.59</td><td>4.97 / 2.71 / 13.46</td><td>6.98 / 5.20 / 15.05</td><td>7.54 / 5.64 / 19.08</td></tr>
+              <tr><th scope="row"><i>e</i><sub>EPE</sub> (px) &darr;</th><td>5.52 / 4.22 / 11.68</td><td>6.05 / 4.74 / 12.02</td><td>6.17 / 4.05 / 16.96</td><td>8.46 / 6.97 / 17.79</td><td>9.04 / 6.67 / 20.73</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="band tinted" id="theory">
+      <div class="wrap">
+        <p class="eyebrow">07 / Geometry</p>
+        <h2>Why relative rulers work</h2>
+        <p class="section-copy">Monocular depth has no absolute scale, but length ratios survive a similarity transformation. The ruler uses only ratios and directions, so it represents the intended edit anyway.</p>
+        <ol class="propositions">
+          <li><strong>Distance-ratio consistency.</strong> For a point set that is not collinear, the predicted and true geometries agree on all length ratios if and only if they differ by a similarity transformation.</li>
+          <li><strong>Equivariance.</strong> Under that transformation, the ruler endpoints, the shifted scene points and the swept surface transform together, so the rendered cues are the same images.</li>
+          <li><strong>Stability.</strong> If each control point is off by at most <i>&eta;</i>, the endpoint error is at most (1 + 2<i>&alpha;r</i> + 4<i>&alpha;L</i>/<i>d</i><sub>AB</sub>)<i>&eta;</i>, so <i>A</i> and <i>B</i> should be far apart.</li>
+        </ol>
+        <div class="verification">
+          <figure class="paper-figure spacing">
+            <a data-zoom href="static/hd/figures/ab_spacing.svg"><img src="static/hd/figures/ab_spacing.svg" loading="lazy" alt="Direction error decreases with A&ndash;B spacing for both DA3 and MoGe-3."></a>
+            <figcaption>Direction error falls as <i>A</i> and <i>B</i> move apart (solid: median; dashed: P90).</figcaption>
+          </figure>
+          <div class="table-wrap" tabindex="0" role="region" aria-labelledby="bound-caption">
+            <table id="table-bound">
+              <caption id="bound-caption">The stability bound at <i>T</i><sub>0</sub>: a maximum error / bound of at most 1 means it always holds.</caption>
+              <thead>
+                <tr><th rowspan="2" scope="col">Depth</th><th rowspan="2" scope="col">&alpha;</th><th colspan="2" scope="colgroup">Error / bound</th><th colspan="2" scope="colgroup">Relative error (%)</th></tr>
+                <tr><th scope="col">Med.</th><th scope="col">Max</th><th scope="col">Med.</th><th scope="col">P90</th></tr>
+              </thead>
+              <tbody>
+                <tr><th scope="row">DA3</th><td>0</td><td>0.63</td><td>1.00</td><td>0.77</td><td>4.13</td></tr>
+                <tr><th scope="row">DA3</th><td>0.5</td><td>0.18</td><td>0.82</td><td>1.11</td><td>4.75</td></tr>
+                <tr><th scope="row">DA3</th><td>1</td><td>0.15</td><td>0.74</td><td>1.60</td><td>5.77</td></tr>
+                <tr><th scope="row">MoGe-3</th><td>0</td><td>0.66</td><td>1.00</td><td>2.49</td><td>12.15</td></tr>
+                <tr><th scope="row">MoGe-3</th><td>0.5</td><td>0.19</td><td>0.81</td><td>3.31</td><td>12.57</td></tr>
+                <tr><th scope="row">MoGe-3</th><td>1</td><td>0.15</td><td>0.72</td><td>4.84</td><td>13.78</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <div class="table-wrap" tabindex="0" role="region" aria-labelledby="cue-caption">
+          <table id="table-cue">
+            <caption id="cue-caption">Cues rendered from predicted (DA3) versus true geometry (median / P90; IoU: median / P10).</caption>
+            <thead>
+              <tr><th colspan="2" scope="colgroup">Shifted scene</th><th colspan="2" scope="colgroup">Swept surface</th></tr>
+              <tr><th scope="col">Position (px)&darr;</th><th scope="col">Relative (%)&darr;</th><th scope="col">IoU (%)&uarr;</th><th scope="col">Endpoint (px)&darr;</th></tr>
+            </thead>
+            <tbody><tr><td>2.24 / 15.74</td><td>1.01 / 5.35</td><td>94.84 / 86.39</td><td>3.74 / 20.17</td></tr></tbody>
+          </table>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="band" id="bibtex">
+      <div class="reading">
+        <p class="eyebrow">Citation</p>
+        <div class="citation-head"><h2>BibTeX</h2><button id="copy" type="button" class="resource" hidden>Copy BibTeX</button></div>
+        <pre><code id="bib">@misc{chen2027ruleredit,
+  title  = {RulerEdit: Quantitative Image Editing via 3D Rulers},
+  author = {Chen, Jinglin and Zhang, Shiyi and Zhao, Zetong and Ma, Shilin and Tang, Yansong},
+  year   = {2027}
+}</code></pre>
+        <p id="copy-status" class="status" role="status"></p>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap footer"><span class="wordmark"><span class="ruler-mark" aria-hidden="true"></span> RulerEdit</span></footer>
+  <dialog id="lightbox" aria-labelledby="zoom-caption">
+    <div class="zoom-toolbar">
+      <p id="zoom-caption"></p>
+      <button type="button" id="zoom-scale" class="resource" aria-pressed="false" title="Toggle actual pixel size">1:1</button>
+      <button type="button" id="zoom-close" class="icon-button" aria-label="Close image" title="Close image">&times;</button>
+    </div>
+    <div class="zoom-scroll" tabindex="0"><img id="zoom-image" alt=""></div>
+  </dialog>
+</body>
+</html>

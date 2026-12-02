@@ -1,0 +1,1767 @@
+{
+  "schema": 2,
+  "complete": true,
+  "canvas_px": [
+    768,
+    512
+  ],
+  "image_px": [
+    1620,
+    1080
+  ],
+  "thumb_px": [
+    480,
+    320
+  ],
+  "original_path_root": "Anonymized logical paths, not site URLs",
+  "cases": [
+    {
+      "id": "std_clutter__data1_scene_304_task_00_v04",
+      "figure": "4",
+      "row": 1,
+      "group": "synthetic",
+      "crop_px": [
+        90,
+        95,
+        620,
+        413.3333333333333
+      ],
+      "ruler": {
+        "kind": "move",
+        "endpoints_px": [
+          [
+            160.00000000000003,
+            216.0
+          ],
+          [
+            662.7210901507187,
+            323.2502229999911
+          ]
+        ]
+      },
+      "columns": [
+        "Source",
+        "Ground truth",
+        "RulerEdit",
+        "BoxCtrl",
+        "RoPEMover",
+        "PhyEdit",
+        "GPT-Image-2",
+        "Thinking in Boxes"
+      ],
+      "cells": [
+        {
+          "state": "image",
+          "sha256": "572e3ba42e4aaeaf596cc1b1e7f211528192f393776327ed9b4031b1be98deea",
+          "pdf_exact": true,
+          "asset": "4-01-1",
+          "source_size": [
+            768,
+            512
+          ],
+          "original_path": "synthetic/source/std_clutter__data1_scene_304_task_00_v04.png",
+          "source_type": "original"
+        },
+        {
+          "state": "image",
+          "sha256": "f77c3e0bb82d45da2368c9c3ba64879476ff1c5afa058a7e3131c53f2cb710bf",
+          "pdf_exact": true,
+          "asset": "4-01-2",
+          "source_size": [
+            768,
+            512
+          ],
+          "original_path": "synthetic/ground-truth/std_clutter__data1_scene_304_task_00_v04.png",
+          "source_type": "original"
+        },
+        {
+          "state": "image",
+          "sha256": "bd13ef533c5a19aa5d775e7a33b3eda9904d7416779a9bd7629fb27c7be611ac",
+          "pdf_exact": true,
+          "asset": "4-01-3",
+          "source_size": [
+            768,
+            512
+          ],
+          "original_path": "synthetic/ruleredit/std_clutter__data1_scene_304_task_00_v04.png",
+          "source_type": "original"
+        },
+        {
+          "state": "image",
+          "sha256": "0066caaa38843fe1ee63291be462ed428aab1d7131cf879c36f2ba14cdd040eb",
+          "pdf_exact": true,
+          "asset": "4-01-4",
+          "source_size": [
+            768,
+            512
+          ],
+          "original_path": "synthetic/boxctrl/std_clutter__data1_scene_304_task_00_v04.png",
+          "source_type": "original"
+        },
+        {
+          "state": "image",
+          "sha256": "7217d7affbdb92f73eef92582b37a51e04b2b3470279b10fd234382e79a10c7d",
+          "pdf_exact": true,
+          "asset": "4-01-5",
+          "source_size": [
+            768,
+            512
+          ],
+          "original_path": "synthetic/ropemover/std_clutter__data1_scene_304_task_00_v04.png",
+          "source_type": "original"
+        },
+        {
+          "state": "image",
+          "sha256": "27973bb36522bf791204c8e7a8d91aadce2fa036a695bfa559637ebbe39979d1",
+          "pdf_exact": true,
+          "asset": "4-01-6",
+          "source_size": [
+            768,
+            512
+          ],
+          "original_path": "synthetic/phyedit/std_clutter__data1_scene_304_task_00_v04.png",
+          "source_type": "original"
+        },
+        {
+          "state": "image",
+          "sha256": "a77bb1a98d40b08d64ce4448cf984a94d1843df63cfa4c1dd220758b4ac281b3",
+          "pdf_exact": true,
+          "asset": "4-01-7",
+          "source_size": [
+            768,
+            512
+          ],
+          "original_path": "synthetic/gpt-image-2/std_clutter__data1_scene_304_task_00_v04.png",
+          "source_type": "original"
+        },
+        {
+          "state": "image",
+          "sha256": "13d47befbbd6520d3b8d0c53d6e7ada791f45537c87083f01731f3c191623b7c",
+          "asset": "4-01-8-tib",
+          "pdf_exact": false,
+          "source_size": [
+            768,
+            512
+          ],
+          "source_type": "original",
+          "original_path": "synthetic/thinking-in-boxes/std_clutter__data1_scene_304_task_00_v04.png"
+        }
+      ]
+    },
+    {
+      "id": "std_clean__data3_scene_98_task_01_v02",
+      "figure": "4",
+      "row": 2,
+      "group": "synthetic",
+      "crop_px": [
+        200,
+        90,
+        420,
+        280.0
+      ],
+      "ruler": {
+        "kind": "resize",
+        "endpoints_px": [
+          [
+            301.585970048347,
+            188.05724862375897
+          ],
+          [
+            524.6147800862386,
+            227.0261837345624
+          ]
+        ]
+      },
+      "columns": [
+        "Source",
+        "Ground truth",
+        "RulerEdit",
+        "BoxCtrl",
+        "RoPEMover",
+        "PhyEdit",
+        "GPT-Image-2",
+        "Thinking in Boxes"
+      ],
+      "cells": [
+        {
+          "state": "image",
+          "sha256": "1d0e5e759c3e245fee0709dda643afdadc5a88b41de59012eaf5d13b7221a967",
+          "pdf_exact": true,
+          "asset": "4-02-1",
+          "source_size": [
+            768,
+            512
+          ],
+          "original_path": "synthetic/source/std_clean__data3_scene_98_task_01_v02.png",
+          "source_type": "original"
+        },
+        {
+          "state": "image",
+          "sha256": "74765cbe494e65f2b986c5bcfe6ac2614d5ab134edbbaaa8ec29a3c598c6e36c",
+          "pdf_exact": true,
+          "asset": "4-02-2",
+          "source_size": [
+            768,
+            512
+          ],
+          "original_path": "synthetic/ground-truth/std_clean__data3_scene_98_task_01_v02.png",
+          "source_type": "original"
+        },
+        {
+          "state": "image",
+          "sha256": "ec41f9863db43d5333cc89cdac80c37cad985e3739c06f807e7ef013289b4d4f",
+          "pdf_exact": true,
+          "asset": "4-02-3",
+          "source_size": [
+            768,
+            512
+          ],
+          "original_path": "synthetic/ruleredit/std_clean__data3_scene_98_task_01_v02.png",
+          "source_type": "original"
+        },
+        {
+          "state": "image",
+          "sha256": "f30dee1829e7f6767187cfd8006f90bac035c182162ce177f0236cdeb062ae36",
+          "pdf_exact": true,
+          "asset": "4-02-4",
+          "source_size": [
+            768,
+            512
+          ],
+          "original_path": "synthetic/boxctrl/std_clean__data3_scene_98_task_01_v02.png",
+          "source_type": "original"
+        },
+        {
+          "state": "na",
+          "pdf_exact": true
+        },
+        {
+          "state": "na",
+          "pdf_exact": true
+        },
+        {
+          "state": "image",
+          "sha256": "d0734be76258a334bcd03ed8789b2e8a3105bdb67aae11ecd9d2859b792e324c",
+          "pdf_exact": true,
+          "asset": "4-02-7",
+          "source_size": [
+            768,
+            512
+          ],
+          "original_path": "synthetic/gpt-image-2/std_clean__data3_scene_98_task_01_v02.png",
+          "source_type": "original"
+        },
+        {
+          "state": "image",
+          "sha256": "02937e5cacf6da5f7ec85e5dbb2d36c03e9ac9c907a08fdb4a5bbde0b5d2b232",
+          "asset": "4-02-8-tib",
+          "pdf_exact": false,
+          "source_size": [
+            768,
+            512
+          ],
+          "source_type": "original",
+          "original_path": "synthetic/thinking-in-boxes/std_clean__data3_scene_98_task_01_v02.png"
+        }
+      ]
+    },
+    {
+      "id": "d1809af250f2f94a35588a462b26e492",
+      "figure": "4",
+      "row": 3,
+      "group": "captured",
+      "crop_px": [
+        120,
+        80,
+        450,
+        300.0
+      ],
+      "ruler": {
+        "kind": "move",
+        "endpoints_px": [
+          [
+            361.3662371162281,
+            240.55843274853802
+          ],
+          [
+            437.41907346491223,
+            258.8695438596491
+          ]
+        ]
+      },
+      "columns": [
+        "Source",
+        "Ground truth",
+        "RulerEdit",
+        "BoxCtrl",
+        "RoPEMover",
+        "PhyEdit",
+        "GPT-Image-2",
+        "Thinking in Boxes"
+      ],
+      "cells": [
+        {
+          "state": "image",
+          "sha256": "5ffac528358ac7f7b769b92b8df9387723feeb0d7a8d8912feb4f2aaab7f9cf3",
+          "pdf_exact": true,
+          "asset": "4-03-1",
+          "source_size": [
+            768,
+            512
+          ],
+          "original_path": "captured/source/d1809af250f2f94a35588a462b26e492.png",
+          "source_type": "original"
+        },
+        {
+          "state": "image",
+          "sha256": "83e918b1697276a88989db5f38ae14f5118f305dc5c02fd75110ad0f13932c34",
+          "pdf_exact": true,
+          "asset": "4-03-2",
+          "source_size": [
+            768,
+            512
+          ],
+          "original_path": "captured/ground-truth/d1809af250f2f94a35588a462b26e492.png",
+          "source_type": "original"
+        },
+        {
+          "state": "image",
+          "sha256": "b6f4dc50e151d42a9c178bbc168e2e6affeef025a556a3a6444f6c4aa8a65c3f",
+          "pdf_exact": true,
+          "asset": "4-03-3",
+          "source_size": [
+            768,
+            512
+          ],
+          "original_path": "captured/ruleredit/d1809af250f2f94a35588a462b26e492.png",
+          "source_type": "original"
+        },
+        {
+          "state": "image",
+          "sha256": "20de008dfa8d433c9330c4db52c277a5087759f1f26e266e249d518b4e12b060",
+          "asset": "4-03-4",
+          "source_size": [
+            768,
+            512
+          ],
+          "source_type": "original",
+          "original_path": "captured/boxctrl/d1809af250f2f94a35588a462b26e492.png"
+        },
+        {
+          "state": "image",
+          "sha256": "5271da601f3edcbe4208c11cc579165d3ebb843b07a605c26bd6838f0f777d75",
+          "asset": "4-03-5",
+          "source_size": [
+            768,
+            512
+          ],
+          "source_type": "original",
+          "original_path": "captured/ropemover/d1809af250f2f94a35588a462b26e492.png"
+        },
+        {
+          "state": "image",
+          "sha256": "c413e8f95f2c5388e2a3774cc90eaf51684be9e114136c440e6053cf8d6939e2",
+          "asset": "4-03-6",
+          "source_size": [
+            768,
+            512
+          ],
+          "source_type": "original",
+          "original_path": "captured/phyedit/d1809af250f2f94a35588a462b26e492.png"
+        },
+        {
+          "state": "image",
+          "sha256": "27fb26dbe12045f690160f51921eeafcbc2cc99ac896865c5b7055ce7d9c7653",
+          "asset": "4-03-7",
+          "source_size": [
+            768,
+            512
+          ],
+          "source_type": "original",
+          "original_path": "captured/gpt/d1809af250f2f94a35588a462b26e492.png"
+        },
+        {
+          "state": "image",
+          "sha256": "3b8cc9197da4c825df05501305ae432db4a338c87c6b3b480805d9fa000b3fb7",
+          "asset": "4-03-8-tib",
+          "pdf_exact": false,
+          "source_size": [
+            768,
+            512
+          ],
+          "source_type": "original",
+          "original_path": "captured/thinking-in-boxes/d1809af250f2f94a35588a462b26e492.png"
+        }
+      ]
+    },
+    {
+      "id": "fd7a0a9568d7c71fc658a4ce44470d4c",
+      "figure": "4",
+      "row": 4,
+      "group": "captured",
+      "crop_px": [
+        200,
+        40,
+        480,
+        320.0
+      ],
+      "ruler": {
+        "kind": "move",
+        "endpoints_px": [
+          [
+            452.1749065241228,
+            203.04376608187135
+          ],
+          [
+            464.96636567982455,
+            109.16923976608186
+          ]
+        ]
+      },
+      "columns": [
+        "Source",
+        "Ground truth",
+        "RulerEdit",
+        "BoxCtrl",
+        "RoPEMover",
+        "PhyEdit",
+        "GPT-Image-2",
+        "Thinking in Boxes"
+      ],
+      "cells": [
+        {
+          "state": "image",
+          "sha256": "953d9468164e87fa08f5180c85086e3bd1ecee524d8940545f2bbac6f9ec083c",
+          "pdf_exact": true,
+          "asset": "4-04-1",
+          "source_size": [
+            768,
+            512
+          ],
+          "original_path": "captured/source/fd7a0a9568d7c71fc658a4ce44470d4c.png",
+          "source_type": "original"
+        },
+        {
+          "state": "image",
+          "sha256": "3c9fb6925f33c1ffa972a4bf3ca566d4a206795343ca119d9e4370be2458b89e",
+          "pdf_exact": true,
+          "asset": "4-04-2",
+          "source_size": [
+            768,
+            512
+          ],
+          "original_path": "captured/ground-truth/fd7a0a9568d7c71fc658a4ce44470d4c.png",
+          "source_type": "original"
+        },
+        {
+          "state": "image",
+          "sha256": "14e1182f47d3278d37027ba26b9076596146417fa191e855fcb1d25168be6c81",
+          "pdf_exact": true,
+          "asset": "4-04-3",
+          "source_size": [
+            768,
+            512
+          ],
+          "original_path": "captured/ruleredit/fd7a0a9568d7c71fc658a4ce44470d4c.png",
+          "source_type": "original"
+        },
+        {
+          "state": "image",
+          "sha256": "c77278400ca31994e2181ea5bc17ba0f496af5f9597fc1ad94a8a8e58057dfb9",
+          "asset": "4-04-4",
+          "source_size": [
+            768,
+            512
+          ],
+          "source_type": "original",
+          "original_path": "captured/boxctrl/fd7a0a9568d7c71fc658a4ce44470d4c.png"
+        },
+        {
+          "state": "image",
+          "sha256": "928846220b52e9c90bc907894060269c79fadb3d56bbc1d0839fcbfa99e14567",
+          "asset": "4-04-5",
+          "source_size": [
+            768,
+            512
+          ],
+          "source_type": "original",
+          "original_path": "captured/ropemover/fd7a0a9568d7c71fc658a4ce44470d4c.png"
+        },
+        {
+          "state": "image",
+          "sha256": "10f3a2661a8bdc2db79f3d5f3af8eb57e62a64f7f1b913b312d479aff4988940",
+          "asset": "4-04-6",
+          "source_size": [
+            768,
+            512
+          ],
+          "source_type": "original",
+          "original_path": "captured/phyedit/fd7a0a9568d7c71fc658a4ce44470d4c.png"
+        },
+        {
+          "state": "image",
+          "sha256": "253fa28e0711b3e3f73c93d586d19f7f351be7d065814cc04c5192f55bd2f2ac",
+          "asset": "4-04-7",
+          "source_size": [
+            768,
+            512
+          ],
+          "source_type": "original",
+          "original_path": "captured/gpt/fd7a0a9568d7c71fc658a4ce44470d4c.png"
+        },
+        {
+          "state": "image",
+          "sha256": "bb3906158dacd22d5f89b4af0d6bb2fca49cf97f9d88d62d5718e8c64cf21c6c",
+          "asset": "4-04-8-tib",
+          "pdf_exact": false,
+          "source_size": [
+            768,
+            512
+          ],
+          "source_type": "original",
+          "original_path": "captured/thinking-in-boxes/fd7a0a9568d7c71fc658a4ce44470d4c.png"
+        }
+      ]
+    },
+    {
+      "id": "height_diverse_ordered_table_44",
+      "figure": "S4",
+      "row": 1,
+      "group": "synthetic",
+      "crop_px": [
+        132,
+        72,
+        548,
+        365.3333333333333
+      ],
+      "ruler": {
+        "kind": "move",
+        "endpoints_px": [
+          [
+            283.75567027445,
+            261.3845824487528
+          ],
+          [
+            608.3469747423457,
+            216.44132670718696
+          ]
+        ]
+      },
+      "columns": [
+        "Source",
+        "Ground truth",
+        "RulerEdit",
+        "BoxCtrl",
+        "RoPEMover",
+        "PhyEdit",
+        "GPT-Image-2",
+        "Thinking in Boxes"
+      ],
+      "cells": [
+        {
+          "state": "image",
+          "sha256": "183201f7d883e9c61c1dc3bd691f462a944176dd7630a043133f17554ff67992",
+          "pdf_exact": true,
+          "asset": "s4-01-1",
+          "source_size": [
+            768,
+            512
+          ],
+          "original_path": "synthetic/source/height_diverse_ordered_table_44.png",
+          "source_type": "original"
+        },
+        {
+          "state": "image",
+          "sha256": "0431fd3152167ff16e75414ec44c9511b70e290b894e1657fac53183146523e0",
+          "pdf_exact": true,
+          "asset": "s4-01-2",
+          "source_size": [
+            768,
+            512
+          ],
+          "original_path": "synthetic/ground-truth/height_diverse_ordered_table_44.png",
+          "source_type": "original"
+        },
+        {
+          "state": "image",
+          "sha256": "135df36481d02e3cc48a71063ece919367f057f8c039be4cf1991e74d30632bd",
+          "pdf_exact": true,
+          "asset": "s4-01-3",
+          "source_size": [
+            768,
+            512
+          ],
+          "original_path": "synthetic/ruleredit/height_diverse_ordered_table_44.png",
+          "source_type": "original"
+        },
+        {
+          "state": "image",
+          "sha256": "17d7d98b950e44ba3492c13ea7b96f310a1b92c8c40ea3da35aaf5c42cb34ef1",
+          "pdf_exact": true,
+          "asset": "s4-01-4",
+          "source_size": [
+            768,
+            512
+          ],
+          "original_path": "synthetic/boxctrl/height_diverse_ordered_table_44.png",
+          "source_type": "original"
+        },
+        {
+          "state": "image",
+          "sha256": "4e1bcc0a77f0864609a083f88edd4a3b1a59a432f757d0f5842f7d158dc07a10",
+          "pdf_exact": true,
+          "asset": "s4-01-5",
+          "source_size": [
+            768,
+            512
+          ],
+          "original_path": "synthetic/ropemover/height_diverse_ordered_table_44.png",
+          "source_type": "original"
+        },
+        {
+          "state": "image",
+          "sha256": "cc6bf61323a4cd14e45b6daed49282c03bfcb4a6aaa8641c79dd8d75f7bf58ea",
+          "pdf_exact": true,
+          "asset": "s4-01-6",
+          "source_size": [
+            768,
+            512
+          ],
+          "original_path": "synthetic/phyedit/height_diverse_ordered_table_44.png",
+          "source_type": "original"
+        },
+        {
+          "state": "image",
+          "sha256": "e99d61f27e432c7cb4bef6d62398c5a6776f5a4e7f76f19281307def032707ea",
+          "pdf_exact": true,
+          "asset": "s4-01-7",
+          "source_size": [
+            768,
+            512
+          ],
+          "original_path": "synthetic/gpt-image-2/height_diverse_ordered_table_44.png",
+          "source_type": "original"
+        },
+        {
+          "state": "image",
+          "sha256": "d57003bfdf7fa6b73e8dba4cc564ba1c094e8933e551eb315f0cc07ff84c746e",
+          "pdf_exact": true,
+          "asset": "s4-01-8-tib",
+          "source_size": [
+            768,
+            512
+          ],
+          "original_path": "synthetic/thinking-in-boxes/height_diverse_ordered_table_44.png",
+          "source_type": "original"
+        }
+      ]
+    },
+    {
+      "id": "std_clutter__data2_scene_133_task_01_v06",
+      "figure": "S4",
+      "row": 2,
+      "group": "synthetic",
+      "crop_px": [
+        180,
+        66,
+        440,
+        293.3333333333333
+      ],
+      "ruler": {
+        "kind": "resize",
+        "endpoints_px": [
+          [
+            340.67395785203576,
+            278.27822631342013
+          ],
+          [
+            445.97283129340633,
+            265.88109104171224
+          ]
+        ]
+      },
+      "columns": [
+        "Source",
+        "Ground truth",
+        "RulerEdit",
+        "BoxCtrl",
+        "RoPEMover",
+        "PhyEdit",
+        "GPT-Image-2",
+        "Thinking in Boxes"
+      ],
+      "cells": [
+        {
+          "state": "image",
+          "sha256": "70a97446a93dbaef637f1db41a9f65e42987b4abfa7651cc29ff28b62eb4c300",
+          "pdf_exact": true,
+          "asset": "s4-02-1",
+          "source_size": [
+            768,
+            512
+          ],
+          "original_path": "synthetic/source/std_clutter__data2_scene_133_task_01_v06.png",
+          "source_type": "original"
+        },
+        {
+          "state": "image",
+          "sha256": "beecbc1db59dfc403fd19be72aff0695a44514d541bcbb4ba3d30d9e11454ecf",
+          "pdf_exact": true,
+          "asset": "s4-02-2",
+          "source_size": [
+            768,
+            512
+          ],
+          "original_path": "synthetic/ground-truth/std_clutter__data2_scene_133_task_01_v06.png",
+          "source_type": "original"
+        },
+        {
+          "state": "image",
+          "sha256": "d8b24d63a268eaaa309c5fece1fbef0e570888cab649a5f6237caeaf61633c2c",
+          "pdf_exact": true,
+          "asset": "s4-02-3",
+          "source_size": [
+            768,
+            512
+          ],
+          "original_path": "synthetic/ruleredit/std_clutter__data2_scene_133_task_01_v06.png",
+          "source_type": "original"
+        },
+        {
+          "state": "image",
+          "sha256": "3eac3ad1069465bed3261ef9e4895b282e9a730c476046b9ae9422ffaf03f9e3",
+          "pdf_exact": true,
+          "asset": "s4-02-4",
+          "source_size": [
+            768,
+            512
+          ],
+          "original_path": "synthetic/boxctrl/std_clutter__data2_scene_133_task_01_v06.png",
+          "source_type": "original"
+        },
+        {
+          "state": "na",
+          "pdf_exact": true
+        },
+        {
+          "state": "na",
+          "pdf_exact": true
+        },
+        {
+          "state": "image",
+          "sha256": "e589e5ff633988c18de7c7b7adb2dc1fecd1f954764c4c4e35f240ea56188328",
+          "pdf_exact": true,
+          "asset": "s4-02-7",
+          "source_size": [
+            768,
+            512
+          ],
+          "original_path": "synthetic/gpt-image-2/std_clutter__data2_scene_133_task_01_v06.png",
+          "source_type": "original"
+        },
+        {
+          "state": "image",
+          "sha256": "dc60f09eaf5eb354222e4887268a8beacd9987522c299f1cb181682850784a9d",
+          "pdf_exact": true,
+          "asset": "s4-02-8-tib",
+          "source_size": [
+            768,
+            512
+          ],
+          "original_path": "synthetic/thinking-in-boxes/std_clutter__data2_scene_133_task_01_v06.png",
+          "source_type": "original"
+        }
+      ]
+    },
+    {
+      "id": "legacy_fd2c5289547f1ef1febe89dc7376b556",
+      "figure": "S4",
+      "row": 3,
+      "group": "captured",
+      "crop_px": [
+        270,
+        162,
+        270,
+        180.0
+      ],
+      "ruler": {
+        "kind": "move",
+        "endpoints_px": [
+          [
+            378.3755208333333,
+            308.38421052631577
+          ],
+          [
+            474.18692821034205,
+            282.94980537280696
+          ]
+        ]
+      },
+      "columns": [
+        "Source",
+        "Ground truth",
+        "RulerEdit",
+        "BoxCtrl",
+        "RoPEMover",
+        "PhyEdit",
+        "GPT-Image-2",
+        "Thinking in Boxes"
+      ],
+      "cells": [
+        {
+          "state": "image",
+          "sha256": "a8ce4d1f927d296ce9e5ed388b20d2d38c7e00b101a3cee849ef619e4e86ce55",
+          "pdf_exact": true,
+          "asset": "s4-03-1",
+          "source_size": [
+            768,
+            512
+          ],
+          "original_path": "captured/source/legacy_fd2c5289547f1ef1febe89dc7376b556.png",
+          "source_type": "original"
+        },
+        {
+          "state": "image",
+          "sha256": "c87a3fc93d98c77d6776ee599103af4cc68ad6bf682b6c272012d9a39f11e668",
+          "pdf_exact": true,
+          "asset": "s4-03-2",
+          "source_size": [
+            768,
+            512
+          ],
+          "original_path": "captured/ground-truth/legacy_fd2c5289547f1ef1febe89dc7376b556.png",
+          "source_type": "original"
+        },
+        {
+          "state": "image",
+          "sha256": "3437bd1e2f5e31641bb9524e12ec545a368f64ae9d5ba63fc385c68a2db2a5a4",
+          "pdf_exact": true,
+          "asset": "s4-03-3",
+          "source_size": [
+            768,
+            512
+          ],
+          "original_path": "captured/ruleredit/legacy_fd2c5289547f1ef1febe89dc7376b556.png",
+          "source_type": "original"
+        },
+        {
+          "state": "image",
+          "sha256": "e1d63f6e843d554ce52d7f26e01a2cd0ba44bc11bbf3cac4270146d0a41f207e",
+          "asset": "s4-03-4",
+          "source_size": [
+            768,
+            512
+          ],
+          "source_type": "original",
+          "original_path": "captured/boxctrl/legacy_fd2c5289547f1ef1febe89dc7376b556.png"
+        },
+        {
+          "state": "image",
+          "sha256": "0f156a5466d0e367b2d0d6e25fd855e59d6ffd3554e59cf37cff991f6e0d0b92",
+          "asset": "s4-03-5",
+          "source_size": [
+            768,
+            512
+          ],
+          "source_type": "original",
+          "original_path": "captured/ropemover/legacy_fd2c5289547f1ef1febe89dc7376b556.png"
+        },
+        {
+          "state": "image",
+          "sha256": "3ac53a2773bdb1a812fdf55d1bb671b28172769914536637e0335fe99b125c4d",
+          "asset": "s4-03-6",
+          "source_size": [
+            768,
+            512
+          ],
+          "source_type": "original",
+          "original_path": "captured/phyedit/legacy_fd2c5289547f1ef1febe89dc7376b556.png"
+        },
+        {
+          "state": "image",
+          "sha256": "b9a1cc13ecdeef24fb8e16668676cb4edc7907ad5ca4cb140d3ffc046cd423da",
+          "asset": "s4-03-7",
+          "source_size": [
+            768,
+            512
+          ],
+          "source_type": "original",
+          "original_path": "captured/gpt/legacy_fd2c5289547f1ef1febe89dc7376b556.png"
+        },
+        {
+          "state": "image",
+          "sha256": "a1807e8175a98ba74dd93a901d3d9345348240347624487e68382ff5f4a624f0",
+          "pdf_exact": true,
+          "asset": "s4-03-8-tib",
+          "source_size": [
+            768,
+            512
+          ],
+          "original_path": "captured/thinking-in-boxes/legacy_fd2c5289547f1ef1febe89dc7376b556.png",
+          "source_type": "original"
+        }
+      ]
+    },
+    {
+      "id": "0a2fda2cac4230c3f972cb472044f62e",
+      "figure": "S4",
+      "row": 4,
+      "group": "captured",
+      "crop_px": [
+        102,
+        169,
+        495,
+        330.0
+      ],
+      "ruler": {
+        "kind": "move",
+        "endpoints_px": [
+          [
+            178.94101864035093,
+            427.61040935672514
+          ],
+          [
+            557.0494816337718,
+            375.62519298245616
+          ]
+        ]
+      },
+      "columns": [
+        "Source",
+        "Ground truth",
+        "RulerEdit",
+        "BoxCtrl",
+        "RoPEMover",
+        "PhyEdit",
+        "GPT-Image-2",
+        "Thinking in Boxes"
+      ],
+      "cells": [
+        {
+          "state": "image",
+          "sha256": "50110bc03520951f837914d746988bfbb65999f94153217e609106b1177c9abe",
+          "pdf_exact": true,
+          "asset": "s4-04-1",
+          "source_size": [
+            768,
+            512
+          ],
+          "original_path": "captured/source/0a2fda2cac4230c3f972cb472044f62e.png",
+          "source_type": "original"
+        },
+        {
+          "state": "image",
+          "sha256": "d7b855db4333bbd296d4ed195889bfccff5433dcce40e3f5ab844cedd4b4098d",
+          "pdf_exact": true,
+          "asset": "s4-04-2",
+          "source_size": [
+            768,
+            512
+          ],
+          "original_path": "captured/ground-truth/0a2fda2cac4230c3f972cb472044f62e.png",
+          "source_type": "original"
+        },
+        {
+          "state": "image",
+          "sha256": "7fdc075ac98079bda157d24d4810d53e0eefe7413177a739aa6a7ce71d0dd402",
+          "pdf_exact": true,
+          "asset": "s4-04-3",
+          "source_size": [
+            768,
+            512
+          ],
+          "original_path": "captured/ruleredit/0a2fda2cac4230c3f972cb472044f62e.png",
+          "source_type": "original"
+        },
+        {
+          "state": "image",
+          "sha256": "34744edea770638c498b6ddad1708f884628a43f27eebbcebd2a6c50a07e5f86",
+          "asset": "s4-04-4",
+          "source_size": [
+            768,
+            512
+          ],
+          "source_type": "original",
+          "original_path": "captured/boxctrl/0a2fda2cac4230c3f972cb472044f62e.png"
+        },
+        {
+          "state": "image",
+          "sha256": "20d8e7442fa36aa3d25ec02dd54d740229e980e9297ccd114d26c835df01b643",
+          "asset": "s4-04-5",
+          "source_size": [
+            768,
+            512
+          ],
+          "source_type": "original",
+          "original_path": "captured/ropemover/0a2fda2cac4230c3f972cb472044f62e.png"
+        },
+        {
+          "state": "image",
+          "sha256": "d25121df8163029dc9c7be09d225f77a083a64ad742a57badfc44de717c92403",
+          "asset": "s4-04-6",
+          "source_size": [
+            768,
+            512
+          ],
+          "source_type": "original",
+          "original_path": "captured/phyedit/0a2fda2cac4230c3f972cb472044f62e.png"
+        },
+        {
+          "state": "image",
+          "sha256": "fd61ca364188919d361ab2dfc6db4ebb08c0f0c0b838d11691cf7cb57f2561f4",
+          "asset": "s4-04-7",
+          "source_size": [
+            768,
+            512
+          ],
+          "source_type": "original",
+          "original_path": "captured/gpt/0a2fda2cac4230c3f972cb472044f62e.png"
+        },
+        {
+          "state": "image",
+          "sha256": "c6928c2f2a171d431580c39d3846d9a79570922cee14335e6996053a3439d552",
+          "pdf_exact": true,
+          "asset": "s4-04-8-tib",
+          "source_size": [
+            768,
+            512
+          ],
+          "original_path": "captured/thinking-in-boxes/0a2fda2cac4230c3f972cb472044f62e.png",
+          "source_type": "original"
+        }
+      ]
+    },
+    {
+      "id": "e4123b2c90c7f22c2f8f3752e469399a",
+      "figure": "S4",
+      "row": 5,
+      "group": "captured",
+      "crop_px": [
+        42,
+        60,
+        678,
+        452.0
+      ],
+      "ruler": {
+        "kind": "move",
+        "endpoints_px": [
+          [
+            86.5804339364035,
+            361.80100584795326
+          ],
+          [
+            290.86935797871206,
+            337.16678088450294
+          ]
+        ]
+      },
+      "columns": [
+        "Source",
+        "Ground truth",
+        "RulerEdit",
+        "BoxCtrl",
+        "RoPEMover",
+        "PhyEdit",
+        "GPT-Image-2",
+        "Thinking in Boxes"
+      ],
+      "cells": [
+        {
+          "state": "image",
+          "sha256": "f6bad6b78f928da24d141ed9ede1288c1b505e6aa7424c65d2e2a74d056d6742",
+          "pdf_exact": true,
+          "asset": "s4-05-1",
+          "source_size": [
+            768,
+            512
+          ],
+          "original_path": "captured/source/e4123b2c90c7f22c2f8f3752e469399a.png",
+          "source_type": "original"
+        },
+        {
+          "state": "image",
+          "sha256": "925aeb545904160b3ca1ac7f14e43177899df15decfa456a57628ad7ee64b96d",
+          "pdf_exact": true,
+          "asset": "s4-05-2",
+          "source_size": [
+            768,
+            512
+          ],
+          "original_path": "captured/ground-truth/e4123b2c90c7f22c2f8f3752e469399a.png",
+          "source_type": "original"
+        },
+        {
+          "state": "image",
+          "sha256": "c8462d6ac7bee95bdd35c174f8aa64714d58f90de8fa8b8f04ef89e0c8359046",
+          "pdf_exact": true,
+          "asset": "s4-05-3",
+          "source_size": [
+            768,
+            512
+          ],
+          "original_path": "captured/ruleredit/e4123b2c90c7f22c2f8f3752e469399a.png",
+          "source_type": "original"
+        },
+        {
+          "state": "image",
+          "sha256": "396c891b0250e5fd9fb67aedadc585f9920be20131c21060568bbe02060d237d",
+          "asset": "s4-05-4",
+          "source_size": [
+            768,
+            512
+          ],
+          "source_type": "original",
+          "original_path": "captured/boxctrl/e4123b2c90c7f22c2f8f3752e469399a.png"
+        },
+        {
+          "state": "image",
+          "sha256": "36c0fd9b2c050492c38654ffb1d1ee0cddbfe8ae4c974251f6b64d15a9e149ba",
+          "asset": "s4-05-5",
+          "source_size": [
+            768,
+            512
+          ],
+          "source_type": "original",
+          "original_path": "captured/ropemover/e4123b2c90c7f22c2f8f3752e469399a.png"
+        },
+        {
+          "state": "image",
+          "sha256": "a9fbd6dd9dc302cee2aa70d97b3722e5b7a8210e3da67c5e41df0222888a7f03",
+          "asset": "s4-05-6",
+          "source_size": [
+            768,
+            512
+          ],
+          "source_type": "original",
+          "original_path": "captured/phyedit/e4123b2c90c7f22c2f8f3752e469399a.png"
+        },
+        {
+          "state": "image",
+          "sha256": "a9bd2313c6dc5c7def1a1a956711efc36b00aef245acfba0aa80f795b275f4da",
+          "asset": "s4-05-7",
+          "source_size": [
+            768,
+            512
+          ],
+          "source_type": "original",
+          "original_path": "captured/gpt/e4123b2c90c7f22c2f8f3752e469399a.png"
+        },
+        {
+          "state": "image",
+          "sha256": "69e84a4dadde25d2bd66e741010e965b8c95c76844228eac49f82241be780dd1",
+          "pdf_exact": true,
+          "asset": "s4-05-8-tib",
+          "source_size": [
+            768,
+            512
+          ],
+          "original_path": "captured/thinking-in-boxes/e4123b2c90c7f22c2f8f3752e469399a.png",
+          "source_type": "original"
+        }
+      ]
+    },
+    {
+      "id": "fba95cf1760de4aa39fff6dbb52eae31",
+      "figure": "S4",
+      "row": 6,
+      "group": "captured",
+      "crop_px": [
+        245,
+        54,
+        480,
+        320.0
+      ],
+      "ruler": {
+        "kind": "resize",
+        "endpoints_px": [
+          [
+            413.0,
+            112.0
+          ],
+          [
+            488.09056371943194,
+            223.73827878928972
+          ]
+        ]
+      },
+      "columns": [
+        "Source",
+        "Ground truth",
+        "RulerEdit",
+        "BoxCtrl",
+        "RoPEMover",
+        "PhyEdit",
+        "GPT-Image-2",
+        "Thinking in Boxes"
+      ],
+      "cells": [
+        {
+          "state": "image",
+          "sha256": "5e0830f63f6157bfd6361fd776dc75d707e420e340f587729a44cd9b093634d0",
+          "pdf_exact": true,
+          "asset": "s4-06-1",
+          "source_size": [
+            768,
+            512
+          ],
+          "original_path": "captured/source/fba95cf1760de4aa39fff6dbb52eae31.png",
+          "source_type": "original"
+        },
+        {
+          "state": "image",
+          "sha256": "adcf802e0e195408c95c52fec53c328e3b6a3c3c5d8f8df8b46a8e6fb44fa8ae",
+          "pdf_exact": true,
+          "asset": "s4-06-2",
+          "source_size": [
+            768,
+            512
+          ],
+          "original_path": "captured/ground-truth/fba95cf1760de4aa39fff6dbb52eae31.png",
+          "source_type": "original"
+        },
+        {
+          "state": "image",
+          "sha256": "4c8f89b0803a7b4ad1582e984be9cdd405287e9a2fa8eb064453ff8d9705acbe",
+          "pdf_exact": true,
+          "asset": "s4-06-3",
+          "source_size": [
+            768,
+            512
+          ],
+          "original_path": "captured/ruleredit/fba95cf1760de4aa39fff6dbb52eae31.png",
+          "source_type": "original"
+        },
+        {
+          "state": "image",
+          "sha256": "0621e9a16aac3043d39da3ee230307850228ed64e236330e1e6f03ab6333441f",
+          "asset": "s4-06-4",
+          "source_size": [
+            768,
+            512
+          ],
+          "source_type": "original",
+          "original_path": "captured/boxctrl/fba95cf1760de4aa39fff6dbb52eae31.png"
+        },
+        {
+          "state": "image",
+          "sha256": "1b1bfff71fd738eadd0b8873b19928cabc637313e5c2754e42ca50b168b2aa37",
+          "asset": "s4-06-5",
+          "source_size": [
+            768,
+            512
+          ],
+          "source_type": "original",
+          "original_path": "captured/ropemover/fba95cf1760de4aa39fff6dbb52eae31.png"
+        },
+        {
+          "state": "image",
+          "sha256": "6614d945ba2c7f5bdb7ca9d861b19f16b7a259f637bb55b3c994c93464cf83ae",
+          "asset": "s4-06-6",
+          "source_size": [
+            768,
+            512
+          ],
+          "source_type": "original",
+          "original_path": "captured/phyedit/fba95cf1760de4aa39fff6dbb52eae31.png"
+        },
+        {
+          "state": "image",
+          "sha256": "eaa0d70dff4a5f0e3cd25dcdafce4a4d4c64608f39a02645ada7598557277d72",
+          "asset": "s4-06-7",
+          "source_size": [
+            768,
+            512
+          ],
+          "source_type": "original",
+          "original_path": "captured/gpt/fba95cf1760de4aa39fff6dbb52eae31.png"
+        },
+        {
+          "state": "image",
+          "sha256": "1f57c4b3270f3c9cdc324d6b4954aada9a47755cbdd358f827fe2247ff27a238",
+          "pdf_exact": true,
+          "asset": "s4-06-8-tib",
+          "source_size": [
+            768,
+            512
+          ],
+          "original_path": "captured/thinking-in-boxes/fba95cf1760de4aa39fff6dbb52eae31.png",
+          "source_type": "original"
+        }
+      ]
+    },
+    {
+      "id": "59e697ab4f6e315344d813cb9863a975",
+      "figure": "S4",
+      "row": 7,
+      "group": "captured",
+      "crop_px": [
+        190,
+        0,
+        390,
+        260.0
+      ],
+      "ruler": {
+        "kind": "move",
+        "endpoints_px": [
+          [
+            397.6275789473684,
+            38.961333333333314
+          ],
+          [
+            399.8731929824562,
+            137.3529122807017
+          ]
+        ]
+      },
+      "columns": [
+        "Source",
+        "Ground truth",
+        "RulerEdit",
+        "BoxCtrl",
+        "RoPEMover",
+        "PhyEdit",
+        "GPT-Image-2",
+        "Thinking in Boxes"
+      ],
+      "cells": [
+        {
+          "state": "image",
+          "sha256": "c514a71af88b33f6b0d833cc97bfb0bdaa850372cf6cf7e938b681395df0dc98",
+          "pdf_exact": true,
+          "asset": "s4-07-1",
+          "source_size": [
+            768,
+            512
+          ],
+          "original_path": "captured/source/59e697ab4f6e315344d813cb9863a975.png",
+          "source_type": "original"
+        },
+        {
+          "state": "image",
+          "sha256": "8f03104a4d8f04a570467c0332c4cb2ae83cd4ee6bd23f89ea54ddc4e6177fde",
+          "pdf_exact": true,
+          "asset": "s4-07-2",
+          "source_size": [
+            768,
+            512
+          ],
+          "original_path": "captured/ground-truth/59e697ab4f6e315344d813cb9863a975.png",
+          "source_type": "original"
+        },
+        {
+          "state": "image",
+          "sha256": "5d38f69d8af311382567decf4081f2e83d10314bb86a9fcd20f232a54516e533",
+          "pdf_exact": true,
+          "asset": "s4-07-3",
+          "source_size": [
+            768,
+            512
+          ],
+          "original_path": "captured/ruleredit/59e697ab4f6e315344d813cb9863a975.png",
+          "source_type": "original"
+        },
+        {
+          "state": "image",
+          "sha256": "844f166c944db39055099f9815d3af54ba1110aedaa333ef75d4b71cc8cde89a",
+          "asset": "s4-07-4",
+          "source_size": [
+            768,
+            512
+          ],
+          "source_type": "original",
+          "original_path": "captured/boxctrl/59e697ab4f6e315344d813cb9863a975.png"
+        },
+        {
+          "state": "image",
+          "sha256": "2014daeb45198dd033b50f532ae69d2e1d4b066aefcd42ec2ad6309be1baecef",
+          "asset": "s4-07-5",
+          "source_size": [
+            768,
+            512
+          ],
+          "source_type": "original",
+          "original_path": "captured/ropemover/59e697ab4f6e315344d813cb9863a975.png"
+        },
+        {
+          "state": "image",
+          "sha256": "79655e71bfffd2c6b07271f130be7349b2a4f4791ea4020e9e2006422b9b11c0",
+          "asset": "s4-07-6",
+          "source_size": [
+            768,
+            512
+          ],
+          "source_type": "original",
+          "original_path": "captured/phyedit/59e697ab4f6e315344d813cb9863a975.png"
+        },
+        {
+          "state": "image",
+          "sha256": "518fa5dce1a28b61381e1c12452d6d50074be5d28fd02caee2e5cf05de4be6ff",
+          "asset": "s4-07-7",
+          "source_size": [
+            768,
+            512
+          ],
+          "source_type": "original",
+          "original_path": "captured/gpt/59e697ab4f6e315344d813cb9863a975.png"
+        },
+        {
+          "state": "image",
+          "sha256": "9bd8f97d63b2222da74b925effdf1ae3ac1df6e09802c927e5c5bbc565b5f5ab",
+          "pdf_exact": true,
+          "asset": "s4-07-8-tib",
+          "source_size": [
+            768,
+            512
+          ],
+          "original_path": "captured/thinking-in-boxes/59e697ab4f6e315344d813cb9863a975.png",
+          "source_type": "original"
+        }
+      ]
+    },
+    {
+      "id": "fec8745ff6f00443c06cc592dfbcdcdf",
+      "figure": "S4",
+      "row": 8,
+      "group": "captured",
+      "crop_px": [
+        90,
+        0,
+        600,
+        400.0
+      ],
+      "ruler": {
+        "kind": "resize",
+        "endpoints_px": [
+          [
+            393.09278536184206,
+            244.4996725146199
+          ],
+          [
+            390.3126683114035,
+            127.95567251461989
+          ]
+        ]
+      },
+      "columns": [
+        "Source",
+        "Ground truth",
+        "RulerEdit",
+        "BoxCtrl",
+        "RoPEMover",
+        "PhyEdit",
+        "GPT-Image-2",
+        "Thinking in Boxes"
+      ],
+      "cells": [
+        {
+          "state": "image",
+          "sha256": "5117639720422e4702d2795f8e67bb826e8998284091b15f2cad2da8f909c6f8",
+          "pdf_exact": true,
+          "asset": "s4-08-1",
+          "source_size": [
+            768,
+            512
+          ],
+          "original_path": "captured/source/fec8745ff6f00443c06cc592dfbcdcdf.png",
+          "source_type": "original"
+        },
+        {
+          "state": "image",
+          "sha256": "ba80de367d49acc1c083f77fdcfab946f294510d5f23b36ed76f3015c946b310",
+          "pdf_exact": true,
+          "asset": "s4-08-2",
+          "source_size": [
+            768,
+            512
+          ],
+          "original_path": "captured/ground-truth/fec8745ff6f00443c06cc592dfbcdcdf.png",
+          "source_type": "original"
+        },
+        {
+          "state": "image",
+          "sha256": "937285f66ac61b8390127b3c56b8bbd85061a587da3b543ea71dcb71517856d6",
+          "pdf_exact": true,
+          "asset": "s4-08-3",
+          "source_size": [
+            768,
+            512
+          ],
+          "original_path": "captured/ruleredit/fec8745ff6f00443c06cc592dfbcdcdf.png",
+          "source_type": "original"
+        },
+        {
+          "state": "image",
+          "sha256": "27cb6f98c4d7f49c207856575be5d50af1c7da8b721cbb5ffaea6f5a701af158",
+          "asset": "s4-08-4",
+          "source_size": [
+            768,
+            512
+          ],
+          "source_type": "original",
+          "original_path": "captured/boxctrl/fec8745ff6f00443c06cc592dfbcdcdf.png"
+        },
+        {
+          "state": "na",
+          "pdf_exact": true
+        },
+        {
+          "state": "na",
+          "pdf_exact": true
+        },
+        {
+          "state": "image",
+          "sha256": "59a6d1d60ad2372150f91282784c0b30657da2e6d9cd7bbfd7d50384eb2b1df2",
+          "asset": "s4-08-7",
+          "source_size": [
+            768,
+            512
+          ],
+          "source_type": "original",
+          "original_path": "captured/gpt/fec8745ff6f00443c06cc592dfbcdcdf.png"
+        },
+        {
+          "state": "image",
+          "sha256": "a12e43179b5f8451b501392d60a13eeb69c58bf70c1468fa2c20def517de1c6b",
+          "pdf_exact": true,
+          "asset": "s4-08-8-tib",
+          "source_size": [
+            768,
+            512
+          ],
+          "original_path": "captured/thinking-in-boxes/fec8745ff6f00443c06cc592dfbcdcdf.png",
+          "source_type": "original"
+        }
+      ]
+    },
+    {
+      "id": "5562e949aa50304e3a7ac46b63b69db6",
+      "figure": "S4",
+      "row": 9,
+      "group": "captured",
+      "crop_px": [
+        165,
+        104,
+        510,
+        340.0
+      ],
+      "ruler": {
+        "kind": "resize",
+        "endpoints_px": [
+          [
+            326.3862648026316,
+            367.74701754385967
+          ],
+          [
+            484.67507209429823,
+            313.6896608187135
+          ]
+        ]
+      },
+      "columns": [
+        "Source",
+        "Ground truth",
+        "RulerEdit",
+        "BoxCtrl",
+        "RoPEMover",
+        "PhyEdit",
+        "GPT-Image-2",
+        "Thinking in Boxes"
+      ],
+      "cells": [
+        {
+          "state": "image",
+          "sha256": "c6b4a9e6ed8601726fb266b37efeec1f912187d1ec2dff490b45349bd676a48c",
+          "pdf_exact": true,
+          "asset": "s4-09-1",
+          "source_size": [
+            768,
+            512
+          ],
+          "original_path": "captured/source/5562e949aa50304e3a7ac46b63b69db6.png",
+          "source_type": "original"
+        },
+        {
+          "state": "image",
+          "sha256": "9cbe1a386d358d8db07999f5dd1ac54208241229eabdbd8af556b94983ad3549",
+          "pdf_exact": true,
+          "asset": "s4-09-2",
+          "source_size": [
+            768,
+            512
+          ],
+          "original_path": "captured/ground-truth/5562e949aa50304e3a7ac46b63b69db6.png",
+          "source_type": "original"
+        },
+        {
+          "state": "image",
+          "sha256": "41743624b5feec0611407ef42d6b51e8e3707c048a0c6a4adcc7d2fb510d4436",
+          "pdf_exact": true,
+          "asset": "s4-09-3",
+          "source_size": [
+            768,
+            512
+          ],
+          "original_path": "captured/ruleredit/5562e949aa50304e3a7ac46b63b69db6.png",
+          "source_type": "original"
+        },
+        {
+          "state": "image",
+          "sha256": "58356d09d369070ce1fc5036eda934cfc2ec126d42cf4e920621c7d579f30655",
+          "asset": "s4-09-4",
+          "source_size": [
+            768,
+            512
+          ],
+          "source_type": "original",
+          "original_path": "captured/boxctrl/5562e949aa50304e3a7ac46b63b69db6.png"
+        },
+        {
+          "state": "na",
+          "pdf_exact": true
+        },
+        {
+          "state": "na",
+          "pdf_exact": true
+        },
+        {
+          "state": "image",
+          "sha256": "aa7691d7f9172d9d2f04547697a66834989569231a52ac4eed091816fd37a7bc",
+          "asset": "s4-09-7",
+          "source_size": [
+            768,
+            512
+          ],
+          "source_type": "original",
+          "original_path": "captured/gpt/5562e949aa50304e3a7ac46b63b69db6.png"
+        },
+        {
+          "state": "image",
+          "sha256": "9d8e9e0228a30ce68c5ea43528d70e84a3b4ee074a6e8ec017fc096f48aeb5af",
+          "pdf_exact": true,
+          "asset": "s4-09-8-tib",
+          "source_size": [
+            768,
+            512
+          ],
+          "original_path": "captured/thinking-in-boxes/5562e949aa50304e3a7ac46b63b69db6.png",
+          "source_type": "original"
+        }
+      ]
+    },
+    {
+      "id": "44766f4b4af11d67c638aba5a8acee8d",
+      "figure": "S4",
+      "row": 10,
+      "group": "captured",
+      "crop_px": [
+        202,
+        252,
+        369,
+        246.0
+      ],
+      "ruler": {
+        "kind": "resize",
+        "endpoints_px": [
+          [
+            442.02912280701753,
+            438.3376140350877
+          ],
+          [
+            441.9255438596491,
+            378.5155789473684
+          ]
+        ]
+      },
+      "columns": [
+        "Source",
+        "Ground truth",
+        "RulerEdit",
+        "BoxCtrl",
+        "RoPEMover",
+        "PhyEdit",
+        "GPT-Image-2",
+        "Thinking in Boxes"
+      ],
+      "cells": [
+        {
+          "state": "image",
+          "sha256": "87c5268a0ad258ce5dfa68ee4b3d0f040e4844b8de52afe851b387158dc22aa0",
+          "pdf_exact": true,
+          "asset": "s4-10-1",
+          "source_size": [
+            768,
+            512
+          ],
+          "original_path": "captured/source/44766f4b4af11d67c638aba5a8acee8d.png",
+          "source_type": "original"
+        },
+        {
+          "state": "image",
+          "sha256": "969c8fd7b406113e8e3f6d11a7e1e9e6c7dc5b2ed7a0129928106e9007b7e0a9",
+          "pdf_exact": true,
+          "asset": "s4-10-2",
+          "source_size": [
+            768,
+            512
+          ],
+          "original_path": "captured/ground-truth/44766f4b4af11d67c638aba5a8acee8d.png",
+          "source_type": "original"
+        },
+        {
+          "state": "image",
+          "sha256": "cea034d95325f0dce5ca5c105e427a7dbc05e018e00b82dfc75b6a86e7d7ed20",
+          "pdf_exact": true,
+          "asset": "s4-10-3",
+          "source_size": [
+            768,
+            512
+          ],
+          "original_path": "captured/ruleredit/44766f4b4af11d67c638aba5a8acee8d.png",
+          "source_type": "original"
+        },
+        {
+          "state": "image",
+          "sha256": "dea3c85c2fb43c5eed2c6884d3499e352d1ede9dbb8f1d2b0ed84590dfd72d7f",
+          "asset": "s4-10-4",
+          "source_size": [
+            768,
+            512
+          ],
+          "source_type": "original",
+          "original_path": "captured/boxctrl/44766f4b4af11d67c638aba5a8acee8d.png"
+        },
+        {
+          "state": "na",
+          "pdf_exact": true
+        },
+        {
+          "state": "na",
+          "pdf_exact": true
+        },
+        {
+          "state": "image",
+          "sha256": "8c3ad1b76f15e0b8c63f8ea55651bf99b40a5d0f973ce4c9b9d8486fdf9616a4",
+          "asset": "s4-10-7",
+          "source_size": [
+            768,
+            512
+          ],
+          "source_type": "original",
+          "original_path": "captured/gpt/44766f4b4af11d67c638aba5a8acee8d.png"
+        },
+        {
+          "state": "image",
+          "sha256": "e9bd05ddb92f26c9130d2f03e3bcc9badf06ef600549b63773fc14253a58e99e",
+          "pdf_exact": true,
+          "asset": "s4-10-8-tib",
+          "source_size": [
+            768,
+            512
+          ],
+          "original_path": "captured/thinking-in-boxes/44766f4b4af11d67c638aba5a8acee8d.png",
+          "source_type": "original"
+        }
+      ]
+    }
+  ]
+}
